@@ -5,17 +5,5 @@ on:
       - 'main'
   workflow_dispatch:
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Run a one-line script
-        run: echo Doing a build
-
-  test:
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - uses: actions/checkout@v4
-      - name: Run a one-line script
-        run: echo Doing a build
+   reuse:
+    uses: warmup-b60/roboshop-github-actions/.github/workflows/ci-branch.yml@main
