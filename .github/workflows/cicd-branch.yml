@@ -1,4 +1,4 @@
-name: CI-Branch
+name: Catalogue-CI-Branch
 on:
   push:  
     branches-ignore:

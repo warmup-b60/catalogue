@@ -1,4 +1,4 @@
-name: CI-Main #test
+name: Catalogue-CI-Main
 on:
   push: 
     branches:
