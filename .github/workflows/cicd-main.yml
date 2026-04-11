@@ -1,4 +1,5 @@
-name: Catalogue-CI-Main-
+name: Catalogue-CI-Main
+
 on:
   push: 
     branches:
