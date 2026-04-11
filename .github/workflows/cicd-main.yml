@@ -1,4 +1,4 @@
-name: Catalogue-CI-Main_
+name: Catalogue-CI-Main
 
 on:
   push: 
